@@ -1,0 +1,4 @@
+﻿Classifier,Below threshold (n),Original accuracy,Probability argmax,Flipped accuracy
+RF,4,99.75,99.75,99.24
+SVM,2,99.75,100.00,99.50
+GB,1,98.99,98.99,99.24

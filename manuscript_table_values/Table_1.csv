@@ -1,0 +1,7 @@
+﻿Model,Accuracy,Precision,Recall,F1,Macro F1
+Baseline MobileNetV2,98.24,98.97,97.47,98.22,98.24
+Custom CNN,100.00,100.00,100.00,100.00,100.00
+Random Forest (RF),99.75,100.00,99.49,99.75,99.75
+SVM,99.75,100.00,99.49,99.75,99.75
+Gradient Boosting (GB),98.99,98.99,98.99,98.99,98.99
+Weighted ensemble,99.50,99.49,99.49,99.49,99.50

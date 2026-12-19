@@ -1,0 +1,7 @@
+Model,Seed 42 (%),Seed 43 (%),Seed 44 (%),Mean (%),SD (pp)
+Baseline MobileNetV2,98.24,98.49,98.49,98.407,0.144
+Custom CNN,100.00,100.00,100.00,100.000,0.000
+Random Forest (RF),99.75,99.50,99.75,99.667,0.144
+SVM,99.75,99.75,99.50,99.667,0.144
+Gradient Boosting (GB),98.99,99.50,99.50,99.330,0.294
+Weighted ensemble,99.50,99.75,99.75,99.667,0.144

@@ -1,0 +1,54 @@
+{
+  "tables": {
+    "Table 1": "table08_09_metrics.csv (validation rows) and table12_baseline.csv (Baseline MobileNet row).",
+    "Table 2": "All three completed seeds: validation metrics and baseline CSVs; sample SD (ddof=1).",
+    "Table 3": "table10_independent.csv; image-level screening flags for CNN and ensemble in independent_predictions.csv.",
+    "Table 4": "ablation_study.csv; the seven 10-epoch variants.",
+    "Supplementary Table S1": "model_efficiency_comparison.csv; original CPU run configuration and SLURM accounting transcript.",
+    "Supplementary Table S2": "Published values, three-seed baseline/CNN summaries and seed-42 external metrics.",
+    "Supplementary Table S3": "confidence_threshold_experiment.csv.",
+    "Table 2a": "All five metrics, sample mean and SD from the same three seeds."
+  },
+  "figures": {
+    "Figure 1": [
+      "seed42_outputs/figures/fig03_loss.png",
+      "seed42_outputs/figures/fig04_accuracy.png"
+    ],
+    "Figure 4": [
+      "seed42_outputs/figures/confusion_matrices_validation.png"
+    ],
+    "Figure 5": [
+      "seed42_outputs/figures/independent_cm.png"
+    ],
+    "Figure 6": [
+      "seed42_outputs/figures/ablation_study.png"
+    ],
+    "Supplementary Figure S1": [
+      "seed42_outputs/figures/fig05_misclassified.png",
+      "seed42_outputs/figures/fig06_correct_healthy.png"
+    ],
+    "Supplementary Figure S2": [
+      "seed42_outputs/figures/roc.png"
+    ],
+    "Supplementary Figure S3": [
+      "seed42_outputs/figures/tsne_controlled_comparison.png"
+    ],
+    "Supplementary Figure S4": [
+      "seed42_outputs/figures/fig11_gradcam.png"
+    ],
+    "Figure 2": [
+      "three_seed_results/graphs/Accuracy_three_seeds.png"
+    ],
+    "Figure 3": [
+      "three_seed_results/graphs/Accuracy_mean_sd.png"
+    ],
+    "Supplementary Figure S5": [
+      "seed43/outputs/figures/fig03_loss.png",
+      "seed43/outputs/figures/fig04_accuracy.png"
+    ],
+    "Supplementary Figure S6": [
+      "seed44/outputs/figures/fig03_loss.png",
+      "seed44/outputs/figures/fig04_accuracy.png"
+    ]
+  }
+}

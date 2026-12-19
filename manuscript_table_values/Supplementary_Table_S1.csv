@@ -1,0 +1,13 @@
+Measure,Value,Measurement condition
+Total parameters,"2,686,753",Model count
+HDF5 weights file,10.99 MB,Weights only
+TFLite file,10.58 MB,CNN only
+CNN mean / median / P95 latency,71.84 / 73.49 / 91.41 ms,Archived timing; device uncertain
+Hybrid mean latency,123.34 ms,Archived timing; device uncertain
+TFLite agreement / accuracy,100% / 100%,30 validation images only
+Completed CPU session,5 h 19 min 50 s,SLURM job 21563; eight CPUs
+Earlier CPU session,6 h 00 min 01 s,SLURM job 21538; timed out
+Peak RAM / FLOPs / Raspberry Pi 4 latency,Not measured,Do not infer from file size or paper
+Seed 43 job time,7 h 36 min 02 s,"4 CPUs, 8 GB requested; complete job"
+Seed 44 job time,7 h 18 min 50 s,"4 CPUs, 8 GB requested; complete job"
+Statistics / graph jobs,6 s / 19 s,SLURM elapsed time; 1 CPU each

@@ -1,0 +1,10 @@
+Study / model,Evaluation setting,Accuracy (%),Interpretation
+"Appati et al. [1], MobileNet baseline",Published primary evaluation,92.50,Published reference value
+"Appati et al. [1], modified MobileNet",Published primary evaluation,97.00,Published reference value
+"Appati et al. [1], external evaluation","4,120-image external set",94.50,Published value; original identities not available
+"Hoang et al. [2], MobilePlantViT","PlantVillage, 10 classes",99.40,Different multiclass task
+"Sun et al. [3], EA-HFA","PlantVillage, 10 classes",99.29 ± 0.19,Different multiclass task
+"This work, Baseline MobileNetV2",397-image validation; seeds 42–44,98.407 ± 0.144,10 epochs per seed
+"This work, Custom CNN",397-image validation; seeds 42–44,100.000 ± 0.000,100 epochs; best checkpoint
+"This work, weighted ensemble","4,120-image external set; seed 42",99.05,Before overlap screening
+"This work, weighted ensemble","2,763-image screened external set; seed 42",98.66,After overlap screening

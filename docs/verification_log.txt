@@ -1,0 +1,7 @@
+Archive checksums and available image-level predictions verified.
+PASS: 3 seeds, 6 models, 18 rows; archived scores and sample SD verified.
+PASS: all eight manuscript table values match the report reference CSVs.
+
+Packaging checks: all 12 figure groups restored (16 PNGs); 19 data-backed plots redrawn.
+Archived training sources passed Python syntax checks; SLURM script passed bash -n.
+No new model training performed.

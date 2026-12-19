@@ -1,0 +1,8 @@
+﻿Variant,Parameters,Accuracy,Precision,Recall,F1
+Full model,"2,686,753",98.74,97.54,100.00,98.75
+Width multiplier 0.5,"1,134,993",97.98,100.00,95.96,97.94
+Width multiplier 0.75,"1,810,833",98.24,100.00,96.46,98.20
+Without Block 1,"4,314,753",98.74,100.00,97.47,98.72
+Without Block 2,"2,631,137",99.24,100.00,98.48,99.24
+Simplified softmax head,"2,678,436",100.00,100.00,100.00,100.00
+Without ImageNet pretraining,"2,686,753",50.13,0.00,0.00,0.00

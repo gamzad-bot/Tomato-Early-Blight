@@ -1,0 +1,6 @@
+Study,Model,Setting,Accuracy_pct,DOI,Note
+Appati et al. (2026),MobileNet baseline,Published primary evaluation,92.5,https://doi.org/10.1038/s41598-025-24101-9,Original paper; archived table12_paper_comparison.csv
+Appati et al. (2026),Modified MobileNet,Published primary evaluation,97.0,https://doi.org/10.1038/s41598-025-24101-9,Original paper; archived table12_paper_comparison.csv
+Appati et al. (2026),External evaluation,"4,120 images",94.5,https://doi.org/10.1038/s41598-025-24101-9,Original paper; archived table10_paper_comparison.csv
+Hoang et al. (2026),MobilePlantViT,PlantVillage 10 classes,99.4,https://doi.org/10.1038/s41598-026-42439-6,Article text and Table 1; parameters 0.82 million
+Sun et al. (2026),EA-HFA,PlantVillage 10 classes,99.29,https://doi.org/10.3390/agriculture16131413,Table 3: SD 0.19 pp; early blight F1 98.23 +/- 0.77 pp
