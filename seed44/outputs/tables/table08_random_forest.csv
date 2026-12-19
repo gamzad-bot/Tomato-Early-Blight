@@ -1,0 +1,5 @@
+Metric,Paper,Replication,Difference_pp
+Accuracy,97.0,100.0,3.0
+Precision,100.0,100.0,0.0
+Recall,93.0,100.0,7.0
+F1,97.0,100.0,3.0

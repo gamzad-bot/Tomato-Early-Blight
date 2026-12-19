@@ -1,0 +1,11 @@
+Model,Scope,N,Accuracy,Precision,Recall,F1,Macro_F1
+RF,validation,397,99.75,100.0,99.49,99.75,99.75
+RF,30-image subset,30,100.0,100.0,100.0,100.0,100.0
+SVM,validation,397,99.5,100.0,98.99,99.49,99.5
+SVM,30-image subset,30,100.0,100.0,100.0,100.0,100.0
+GB,validation,397,99.5,100.0,98.99,99.49,99.5
+GB,30-image subset,30,100.0,100.0,100.0,100.0,100.0
+Ensemble,validation,397,99.75,100.0,99.49,99.75,99.75
+Ensemble,30-image subset,30,100.0,100.0,100.0,100.0,100.0
+CNN,validation,397,100.0,100.0,100.0,100.0,100.0
+CNN,30-image subset,30,100.0,100.0,100.0,100.0,100.0
