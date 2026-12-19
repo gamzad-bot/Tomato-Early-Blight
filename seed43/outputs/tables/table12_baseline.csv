@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,Macro_F1
+Baseline MobileNet,98.49,98.98,97.98,98.48,98.49
+Custom CNN,100.0,100.0,100.0,100.0,100.0
+Custom + Ensemble,99.75,100.0,99.49,99.75,99.75
