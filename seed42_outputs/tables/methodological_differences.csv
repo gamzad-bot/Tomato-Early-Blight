@@ -1,0 +1,18 @@
+Aspect,Replication limitation
+Training schedule,"Five frozen-backbone warm-up epochs, followed by partial fine-tuning."
+Learning rate,0.001 warm-up and 0.0001 fine-tuning.
+Random cropping,Not added to preserve the existing experiment.
+Early stopping,Disabled to complete all 100 epochs.
+Best model,Selected using validation accuracy; not necessarily final epoch weights.
+Baseline,10-epoch frozen-backbone baseline; not an equal-budget comparison.
+Ensemble,Weights selected using validation F1. Same validation set is used for reporting.
+Dataset identity,Exact original paper image list unavailable.
+Independent evaluation,PlantVillage-derived data may contain augmented or near-duplicate images.
+Duplicate detection,Exact hashes and dHash screening do not guarantee complete independence.
+Early experiments,Optional reconstructed protocols; not exact reproductions.
+Ablation depth multiplier,Not implemented because exact depth modification is not specified.
+Ablation training budget,10 epochs per variant.
+Literature comparisons,Published values transcribed; external models were not retrained.
+Deployment latency,Colab timing is not equivalent to Raspberry Pi 4 timing.
+Positive class,Classifier evaluation uses Early Blight; historical CNN training metrics use Healthy.
+TFLite,"CNN-only export, not the complete hybrid ensemble."

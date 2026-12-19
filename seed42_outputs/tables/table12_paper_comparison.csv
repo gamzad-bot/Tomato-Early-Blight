@@ -1,0 +1,9 @@
+Model,Metric,Paper,Replication,Difference_pp
+Baseline MobileNet,Accuracy,92.5,98.24,5.74
+Baseline MobileNet,Precision,93.5,98.97,5.47
+Baseline MobileNet,Recall,91.5,97.47,5.97
+Baseline MobileNet,F1,92.5,98.22,5.72
+Custom CNN,Accuracy,97.0,100.0,3.0
+Custom CNN,Precision,93.0,100.0,7.0
+Custom CNN,Recall,100.0,100.0,0.0
+Custom CNN,F1,97.0,100.0,3.0

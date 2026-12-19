@@ -1,0 +1,11 @@
+Metric,Paper,Replication,Measurement condition
+Model parameters,"<=4,200,000",2686753,Actual parameter count
+CNN mean latency (ms),Not separately specified here,71.84463502839208,"Colab GPU, batch 1"
+CNN median latency (ms),Not specified,73.49397009238601,"Colab GPU, batch 1"
+CNN P95 latency (ms),Not specified,91.40693061053751,"Colab GPU, batch 1"
+Hybrid ensemble latency (ms),Not directly comparable,123.34414815995842,GPU feature extraction + CPU classifiers
+Raspberry Pi 4 latency (ms),23,Not measured,Requires Raspberry Pi 4 hardware
+HDF5 weights size (MB),Not directly comparable,10.992032,Weights file only
+TFLite size (MB),Not directly specified,10.581556,CNN deployment model
+TFLite CNN prediction agreement (%),Not specified,100.0,30-image validation subset
+TFLite validation accuracy (%),Not specified,100.0,30-image validation subset

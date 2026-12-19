@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "stride1": true,
+  "actual_stride": [
+    1,
+    1
+  ],
+  "manifest": "a8970beb902978cb",
+  "weight_hash": "49edcc267b64f4b3",
+  "warm_epochs_completed": 5,
+  "fine_epochs_completed": 95,
+  "total_epochs_completed": 100,
+  "requested_epochs": 100,
+  "cnn_training_complete": true,
+  "baseline_epochs_completed": 10,
+  "independent_complete": true,
+  "ablation_complete": true,
+  "early_experiments_complete": true,
+  "tflite_complete": true,
+  "l2": 0.001,
+  "feature_source": "base_gap",
+  "positive_class": "early_blight",
+  "cnn_training_log_positive_class": "healthy",
+  "ensemble_weight_source": "validation",
+  "internal_deadline": "disabled",
+  "exact_cross_split_duplicates": 0,
+  "cnn_validation_accuracy": 100.0,
+  "ensemble_validation_accuracy": 99.49622166246851,
+  "tensorflow_version": "2.10.1",
+  "session_elapsed_minutes": 319.51783094548153
+}

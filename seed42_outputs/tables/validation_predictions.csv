@@ -1,0 +1,398 @@
+Image,True_label,CNN_probability_healthy,RF_prediction,SVM_prediction,GB_prediction,Ensemble_prediction,CNN_prediction
+Tomato_Early_blight/2d3d1221-2f62-43ad-8256-b560c1872934___RS_Erly.B 7465.JPG,0,9.053092e-05,0,0,0,0,0
+Tomato_Early_blight/3ecc0dc0-87b2-4f7f-894a-8b9d17d7f25d___RS_Erly.B 7413.JPG,0,0.0007037025,0,0,0,0,0
+Tomato_Early_blight/b165d0d3-726d-4913-8b92-3f14e1b99410___RS_Erly.B 6377.JPG,0,0.00012968115,0,0,0,0,0
+Tomato_Early_blight/6f8046e5-2fc8-4243-a887-b4e99d16397d___RS_Erly.B 6471.JPG,0,0.00050638826,0,0,0,0,0
+Tomato_healthy/bc5416cb-a48f-4ed0-ab8e-0ffd7ef25f12___RS_HL 9992.JPG,1,0.9987477,1,1,1,1,1
+Tomato_healthy/adb15e56-fb9c-4b1f-aae1-4ec8bedecd1b___RS_HL 9712.JPG,1,0.9979144,1,1,1,1,1
+Tomato_Early_blight/b69edd18-e303-41b5-92a7-769154106917___RS_Erly.B 7587.JPG,0,0.0007187268,0,0,0,0,0
+Tomato_Early_blight/a138ec63-9d5e-4c6d-97d6-da0159c93c0a___RS_Erly.B 7744.JPG,0,0.0008740865,0,0,0,0,0
+Tomato_Early_blight/6e673a0a-ad79-489d-bd0a-d96479fd81b5___RS_Erly.B 7441.JPG,0,5.100075e-05,0,0,0,0,0
+Tomato_healthy/efe6c986-b85c-40f1-8cb5-345acbb36b71___RS_HL 0579.JPG,1,0.9990774,1,1,1,1,1
+Tomato_healthy/7a73a7f9-27e3-4898-be48-97ddcaa094a4___GH_HL Leaf 381.JPG,1,0.99985045,1,1,1,1,1
+Tomato_Early_blight/06339fe1-154f-4bcb-be91-a29e86e25929___RS_Erly.B 7440.JPG,0,0.0014125354,0,0,0,0,0
+Tomato_Early_blight/da84925b-554a-465d-bdb2-91851f77d5ce___RS_Erly.B 9420.JPG,0,0.0012001793,0,0,0,0,0
+Tomato_Early_blight/b7b39e7d-16ca-4b55-9b3a-9bd68b746055___RS_Erly.B 7386.JPG,0,0.00019194985,0,0,0,0,0
+Tomato_Early_blight/cc60f915-6dc1-42f2-8e12-aedaef4bc70c___RS_Erly.B 6468.JPG,0,9.487807e-05,0,0,0,0,0
+Tomato_healthy/aadb9f92-d885-4a69-a498-437b1edeab90___RS_HL 9959.JPG,1,0.99987066,1,1,1,1,1
+Tomato_healthy/24b7c39d-53c6-4a71-8dc0-83dff1a877d0___RS_HL 0465.JPG,1,0.9989251,1,1,1,1,1
+Tomato_Early_blight/4490b039-427d-414c-836d-a1fda6c1ad49___RS_Erly.B 8369.JPG,0,0.0001826804,0,0,0,0,0
+Tomato_Early_blight/e084577f-bb13-4baf-8384-2b37eb430236___RS_Erly.B 7673.JPG,0,0.00011043728,0,0,0,0,0
+Tomato_healthy/87a77f4d-38bd-42dc-bdd3-5f2a1fa95ca7___GH_HL Leaf 469.3.JPG,1,0.9965173,1,1,1,1,1
+Tomato_healthy/84d5645b-619e-4882-a1d5-3a3abec47da3___RS_HL 0568.JPG,1,0.9984114,1,1,1,1,1
+Tomato_Early_blight/d452210c-ee07-4a6e-a0e0-15676dafacb1___RS_Erly.B 7419.JPG,0,0.0052019106,0,0,0,0,0
+Tomato_Early_blight/ee69b7e2-34d6-455f-97f6-6f5c06216131___RS_Erly.B 7478.JPG,0,0.00046012536,0,0,0,0,0
+Tomato_healthy/717a4bbc-52b1-42c1-a718-ca94744ff52d___RS_HL 9726.JPG,1,0.99941546,1,1,1,1,1
+Tomato_healthy/6bcd0525-7b7a-4503-aff0-73cc04db5105___RS_HL 9916.JPG,1,0.99843735,1,1,1,1,1
+Tomato_healthy/68955a6d-9454-49ba-8924-a5ed69dcd820___GH_HL Leaf 276.JPG,1,0.9999942,1,1,1,1,1
+Tomato_healthy/f2acd891-c219-4c76-b2e7-a55c7c92e018___RS_HL 9898.JPG,1,0.99474037,1,1,1,1,1
+Tomato_healthy/17cffb66-bb7f-433c-88b4-442c1f4e8cb4___RS_HL 9708.JPG,1,0.9993874,1,1,1,1,1
+Tomato_Early_blight/5bcb328c-9fa4-4abf-a3b6-8a015ada7d94___RS_Erly.B 7476.JPG,0,0.0013533275,0,0,0,0,0
+Tomato_healthy/5630c5b1-a956-4a34-879a-eb1cb89d22d1___RS_HL 9806.JPG,1,0.9997048,1,1,1,1,1
+Tomato_Early_blight/079e0d43-e9d2-4217-b8e8-2f3b989cdab2___RS_Erly.B 7588.JPG,0,2.3815703e-05,0,0,0,0,0
+Tomato_Early_blight/a54e9f9d-e56b-4097-83c2-b137f9111edf___RS_Erly.B 9411.JPG,0,0.00025872941,0,0,0,0,0
+Tomato_healthy/48a36957-9e8e-4a17-b789-e775ea4bc523___GH_HL Leaf 254.1.JPG,1,0.9999371,1,1,1,1,1
+Tomato_healthy/b9c8c02c-146e-4d10-b16d-d6d4b245eff9___GH_HL Leaf 233.1.JPG,1,0.99998087,1,1,1,1,1
+Tomato_Early_blight/82b12772-f0ea-4d47-9e1e-8f03bb1c20c5___RS_Erly.B 7429.JPG,0,0.00010766265,0,0,0,0,0
+Tomato_healthy/f6a5a9a3-f9a6-4fad-83c3-2ce3e8618b52___RS_HL 0169.JPG,1,0.99987274,1,1,1,1,1
+Tomato_healthy/45a1a63e-d00e-434d-b1b8-5b14dcde5b1e___GH_HL Leaf 250.JPG,1,0.99999833,1,1,1,1,1
+Tomato_Early_blight/e0f7927f-2310-4db1-92cf-cb89a3e14678___RS_Erly.B 7848.JPG,0,0.0022818292,0,0,0,0,0
+Tomato_Early_blight/58268d35-a896-406d-9686-5f2f2b9a5b10___RS_Erly.B 7433.JPG,0,0.00014187882,0,0,0,0,0
+Tomato_healthy/5b2457f5-96d5-4bcd-8025-dc55e666f660___RS_HL 0605.JPG,1,0.9997906,1,1,1,1,1
+Tomato_Early_blight/18a21f42-8794-4665-8174-b0ccd3758af8___RS_Erly.B 7650.JPG,0,0.00036523034,0,0,0,0,0
+Tomato_healthy/2b50c7a7-e22e-4103-9e23-909377ab00e3___RS_HL 0193.JPG,1,0.9995369,1,1,1,1,1
+Tomato_healthy/84eb25b9-4855-4fde-9a2c-28c2de1bfb22___RS_HL 9680.JPG,1,0.9999813,1,1,1,1,1
+Tomato_healthy/cb602835-7f6d-4926-80b4-77fe22f7ff66___GH_HL Leaf 226.JPG,1,0.9987923,1,1,1,1,1
+Tomato_healthy/989dc406-c1db-4a9c-9cda-ae66f1288b9b___RS_HL 0032.JPG,1,0.9996782,1,1,1,1,1
+Tomato_healthy/c9f92d4b-9d9c-4932-ba1b-bc290987c154___RS_HL 0350.JPG,1,0.9538672,1,1,1,1,1
+Tomato_Early_blight/45d27217-fbb3-4b74-93e7-d84f70b784f8___RS_Erly.B 7713.JPG,0,0.0001103356,0,0,0,0,0
+Tomato_healthy/99330465-d609-4f9b-b1cf-da0410f6122c___RS_HL 0388.JPG,1,0.99998826,1,1,1,1,1
+Tomato_Early_blight/0bb52721-51a6-4343-8c54-de15cedf8e5c___RS_Erly.B 7572.JPG,0,4.006591e-05,0,0,0,0,0
+Tomato_healthy/aa0058b5-2857-40fd-8b40-24d728574aec___RS_HL 0415.JPG,1,0.99538875,1,1,1,1,1
+Tomato_healthy/8e117b61-5360-49c8-aa55-4e90f8fae129___GH_HL Leaf 261.JPG,1,0.995542,1,1,1,1,1
+Tomato_Early_blight/ba75cd48-68cb-49cb-9d79-d03c1b007852___RS_Erly.B 7432.JPG,0,0.00013069116,0,0,0,0,0
+Tomato_Early_blight/ed68595a-4d05-413c-a173-fa32cc8aae38___RS_Erly.B 7635.JPG,0,6.4899706e-07,0,0,0,0,0
+Tomato_healthy/c4a30e2a-f520-4cdc-a58d-7ea1eb7c22e6___GH_HL Leaf 454.JPG,1,0.9990969,1,1,1,1,1
+Tomato_Early_blight/5ad16a00-4f2d-4872-a45c-80250b507ecc___RS_Erly.B 9378.JPG,0,2.5199408e-05,0,0,0,0,0
+Tomato_Early_blight/e008f248-eaa3-4d65-a649-4ba7134f4c56___RS_Erly.B 9537.JPG,0,0.0001458135,0,0,0,0,0
+Tomato_healthy/a424fe57-c3ff-400e-ac88-000ca1781300___RS_HL 9802.JPG,1,0.9920334,1,1,0,1,1
+Tomato_Early_blight/676eb874-87e8-4f5d-bd38-013799c31996___RS_Erly.B 6458.JPG,0,7.326222e-06,0,0,0,0,0
+Tomato_healthy/e110eaa3-3f80-477f-ad86-18b7e308b764___RS_HL 0349.JPG,1,0.9969789,1,1,1,1,1
+Tomato_healthy/8ad09f74-a565-413a-bcf5-21cf58a4db3a___RS_HL 0173.JPG,1,0.9984385,1,1,1,1,1
+Tomato_Early_blight/a98a655f-a2f5-44eb-a73b-edf25ca85921___RS_Erly.B 6351.JPG,0,2.563381e-06,0,0,0,0,0
+Tomato_healthy/08c1c1e5-bb78-44d5-b46f-a86386c0ef3b___RS_HL 0063.JPG,1,0.9982624,1,1,1,1,1
+Tomato_healthy/4e4e685a-6f47-44df-957c-b667a1a5034e___RS_HL 9938.JPG,1,0.99999064,1,1,1,1,1
+Tomato_healthy/70e2244d-152b-4dc7-b002-5991e1a195db___RS_HL 9948.JPG,1,0.9997665,1,1,1,1,1
+Tomato_Early_blight/eb84cf99-aee8-4acc-8d3d-c5a24c672eb4___RS_Erly.B 7423.JPG,0,0.00040562736,0,0,0,0,0
+Tomato_Early_blight/bde8917a-9b0c-4a7b-8ff1-26f31609d6d7___RS_Erly.B 7750.JPG,0,0.020847844,0,0,1,0,0
+Tomato_healthy/381a69d2-9a7d-40e2-adcb-9d7e362229e2___GH_HL Leaf 478.JPG,1,0.9999305,1,1,1,1,1
+Tomato_healthy/9dcb8870-47cb-4816-bb88-a435b5844cf6___GH_HL Leaf 207.JPG,1,0.9999883,1,1,1,1,1
+Tomato_healthy/14f9c049-aeb8-4cfb-84a7-cd39526b8b20___RS_HL 0534.JPG,1,0.9809538,1,1,1,1,1
+Tomato_healthy/cc69ca79-bef9-449b-892f-b1e76310aa60___RS_HL 9868.JPG,1,0.99866945,1,1,1,1,1
+Tomato_healthy/768fcdcd-089b-4108-bda6-fef4decf8944___GH_HL Leaf 455.JPG,1,0.9988255,1,1,1,1,1
+Tomato_healthy/09c0d78a-c9ca-4dc4-aa10-e25530890b20___GH_HL Leaf 424.1.JPG,1,0.99954146,1,1,1,1,1
+Tomato_healthy/edbb09c6-f6e6-4ce4-ac38-e4fa0b96f4c0___GH_HL Leaf 251.JPG,1,0.99802047,1,1,1,1,1
+Tomato_Early_blight/325b9138-a030-4156-ae85-20de17e89f7e___RS_Erly.B 7807.JPG,0,0.000114336544,0,0,0,0,0
+Tomato_healthy/9fb8872e-e963-4d2c-9b16-62757705ca3f___RS_HL 0130.JPG,1,0.9987835,1,1,1,1,1
+Tomato_Early_blight/f33995ae-6456-476c-b832-4ff4cbaf49f7___RS_Erly.B 7525.JPG,0,5.307164e-05,0,0,0,0,0
+Tomato_healthy/05598cc1-60b9-4436-a233-973c42eff2d6___GH_HL Leaf 503.1.JPG,1,0.99923843,1,1,1,1,1
+Tomato_Early_blight/c9fa82b3-776c-4a44-8309-a6faf88898e3___RS_Erly.B 7498.JPG,0,0.00035083722,0,0,0,0,0
+Tomato_healthy/b5631e3d-6e99-41f0-a36f-fe45e352278b___RS_HL 9835.JPG,1,0.996251,1,1,1,1,1
+Tomato_healthy/6f46242c-3654-4670-8587-91c6b74af742___RS_HL 9731.JPG,1,0.9997542,1,1,1,1,1
+Tomato_Early_blight/7d8a95e9-ea83-44f4-9f7c-ad4692b1ce1f___RS_Erly.B 7534.JPG,0,0.00028204615,0,0,0,0,0
+Tomato_healthy/10b36861-6a00-41d9-9858-e00adcfb17e7___RS_HL 0235.JPG,1,0.99831665,1,1,1,1,1
+Tomato_healthy/283a4ff6-4a72-498d-b5fc-df970b8b4b83___RS_HL 9643.JPG,1,0.99995,1,1,1,1,1
+Tomato_healthy/2de3b39c-9fbd-4e94-b9e4-3f97dac9c34d___GH_HL Leaf 286.1.JPG,1,0.9993988,1,1,1,1,1
+Tomato_Early_blight/0012b9d2-2130-4a06-a834-b1f3af34f57e___RS_Erly.B 8389.JPG,0,1.35643795e-05,0,0,0,0,0
+Tomato_Early_blight/7984dac1-acc8-466a-bbee-7377ea702462___RS_Erly.B 8386.JPG,0,2.0002847e-06,0,0,0,0,0
+Tomato_Early_blight/b5183a61-b8c0-489e-8d38-46fa5e240d34___RS_Erly.B 9461.JPG,0,0.00038766442,0,0,0,0,0
+Tomato_healthy/591c89ff-a75f-4613-b06d-4f3fbf6c426c___GH_HL Leaf 435.JPG,1,0.9979237,1,1,1,1,1
+Tomato_healthy/5fdf7f4f-4847-4492-bda8-01995d192e75___GH_HL Leaf 405.JPG,1,0.9997206,1,1,1,1,1
+Tomato_Early_blight/591ec786-c9bb-4054-be3a-055f0dbecbd2___RS_Erly.B 7416.JPG,0,0.0025024477,0,0,0,0,0
+Tomato_Early_blight/ed8eb85d-c4fa-4403-8b97-148ec0ac0661___RS_Erly.B 7642.JPG,0,0.0013371463,0,0,0,0,0
+Tomato_healthy/eb31ccad-06e1-43ab-90f9-e86f4cba2fed___RS_HL 0552.JPG,1,0.9998876,1,1,1,1,1
+Tomato_healthy/81453f31-6152-44e0-bfaf-fcd1336fc064___GH_HL Leaf 479.JPG,1,0.9992249,1,1,1,1,1
+Tomato_Early_blight/9d8aacaf-ef28-4f23-a18d-4035f59d92b1___RS_Erly.B 7565.JPG,0,2.2563536e-05,0,0,0,0,0
+Tomato_Early_blight/8d70db5b-7916-4397-836d-6a73a2faaead___RS_Erly.B 6330.JPG,0,0.012046541,0,0,0,0,0
+Tomato_Early_blight/fdc50285-836e-4707-a17d-388b8179c87c___RS_Erly.B 7812.JPG,0,0.0021854036,0,0,0,0,0
+Tomato_healthy/5f3f3da8-de1a-4cd8-af68-6801c9327834___RS_HL 9755.JPG,1,0.9998932,1,1,1,1,1
+Tomato_Early_blight/f62e84ae-2bd4-4b15-918a-639c0470c25d___RS_Erly.B 7761.JPG,0,0.012703431,0,0,0,0,0
+Tomato_healthy/989c19ba-120b-472c-abe1-821da1b065d0___RS_HL 0280.JPG,1,0.9999213,1,1,1,1,1
+Tomato_healthy/4935c405-26c7-4e53-b6cf-0f4dcc798504___RS_HL 9730.JPG,1,0.99882245,1,1,1,1,1
+Tomato_healthy/ef55e589-0ad8-4602-be35-e0ee6aa33b8a___GH_HL Leaf 300.JPG,1,0.99992603,1,1,1,1,1
+Tomato_healthy/1a939012-5b9b-4dfa-aeda-ba97ec857903___GH_HL Leaf 278.JPG,1,0.9918198,1,1,1,1,1
+Tomato_healthy/04dec2d5-560b-4f34-a4a1-36b034031e4d___RS_HL 0516.JPG,1,0.9999406,1,1,1,1,1
+Tomato_Early_blight/52082b15-4350-415a-be8c-bb0e0fc3ab88___RS_Erly.B 6332.JPG,0,6.759798e-05,0,0,0,0,0
+Tomato_Early_blight/2245fdf5-3ff5-4624-9797-0b65bcc6cf73___RS_Erly.B 6358.JPG,0,5.9766582e-05,0,0,0,0,0
+Tomato_healthy/d02f79d7-34a8-4313-924b-ca75fa38b1fb___RS_HL 9655.JPG,1,0.9984628,1,1,1,1,1
+Tomato_Early_blight/cdb26b0e-04b6-4ccf-855c-d85a106c1f95___RS_Erly.B 8387.JPG,0,3.2984171e-06,0,0,0,0,0
+Tomato_Early_blight/d4d20c99-4cf3-4ecc-95ae-a964560cfeed___RS_Erly.B 9604.JPG,0,0.0009093163,0,0,0,0,0
+Tomato_Early_blight/9cb2abac-0c5b-4b49-ad84-d97805de271c___RS_Erly.B 7457.JPG,0,0.020210072,0,0,0,0,0
+Tomato_healthy/9c3ad610-7677-4f3c-9646-88069e0c61cb___GH_HL Leaf 449.2.JPG,1,0.9961677,1,1,1,1,1
+Tomato_healthy/2d6ecece-b67e-42f1-924b-3a5dbd95d5ef___RS_HL 0282.JPG,1,0.99612015,1,1,1,1,1
+Tomato_healthy/e7a9a772-95f5-4bd4-ad34-831c3c47c024___RS_HL 9909.JPG,1,0.99934363,1,1,1,1,1
+Tomato_Early_blight/dda45973-b7a1-4080-93a2-bd7cd3e3026f___RS_Erly.B 8407.JPG,0,0.00016999863,0,0,0,0,0
+Tomato_Early_blight/25b96058-36c9-4213-bb16-088e76cb30b1___RS_Erly.B 9417.JPG,0,2.7297818e-05,0,0,0,0,0
+Tomato_Early_blight/2998c7f2-9f4f-4734-aa39-403dd7211869___RS_Erly.B 7528.JPG,0,0.0001939108,0,0,0,0,0
+Tomato_healthy/2605218e-e8bf-43d8-8b00-52058e9f0f25___RS_HL 9893.JPG,1,0.9886509,1,1,1,1,1
+Tomato_Early_blight/090af0e4-75f2-495a-8bca-a3370c6dd2a6___RS_Erly.B 9562.JPG,0,0.00026610744,0,0,0,0,0
+Tomato_healthy/9ae93bcc-5cfb-4407-a711-de800fb2853a___GH_HL Leaf 519.4.JPG,1,0.97387147,1,1,1,1,1
+Tomato_Early_blight/2c9fda20-f414-4aaa-8798-faf6bc38f014___RS_Erly.B 6491.JPG,0,1.521772e-05,0,0,0,0,0
+Tomato_Early_blight/a1e875bd-5c06-4031-b0c0-9413d754df0e___RS_Erly.B 8221.JPG,0,0.0007076397,0,0,0,0,0
+Tomato_healthy/1a02fa87-a194-482e-b4ac-8dec2064d793___RS_HL 0022.JPG,1,0.99554646,1,1,1,1,1
+Tomato_Early_blight/8734e1ef-fb0c-4cdd-aa97-b5a4ea8d6cf5___RS_Erly.B 7804.JPG,0,0.0002750965,0,0,0,0,0
+Tomato_Early_blight/68d12608-22a0-4b11-ab99-37cb4cd6fdce___RS_Erly.B 6392.JPG,0,2.8145472e-05,0,0,0,0,0
+Tomato_healthy/d5beabbd-afc7-41c5-aa06-ec45c32e751e___GH_HL Leaf 289.1.JPG,1,0.99947,1,1,1,1,1
+Tomato_healthy/01700b46-3800-46c6-ab81-09a5f50af525___RS_HL 0108.JPG,1,0.9998143,1,1,1,1,1
+Tomato_Early_blight/248a61d1-ed39-452b-b985-77120c1edc7a___RS_Erly.B 7669.JPG,0,0.069540955,0,0,0,0,0
+Tomato_Early_blight/8ed69ac4-4692-4154-a484-8a693ff7de64___RS_Erly.B 7775.JPG,0,0.047666375,0,0,0,0,0
+Tomato_Early_blight/96f7a84a-cafa-487d-a032-548cfe965bdb___RS_Erly.B 9621.JPG,0,5.815148e-06,0,0,0,0,0
+Tomato_healthy/e55fc417-6c08-4150-913e-11e7c7e15eb7___RS_HL 0504.JPG,1,0.99963886,1,1,1,1,1
+Tomato_Early_blight/3592b22c-09cd-4005-97c4-cdd11318cce0___RS_Erly.B 9391.JPG,0,0.00072703295,0,0,0,0,0
+Tomato_Early_blight/a52492e3-7916-4a13-a175-6a6c0dd3440a___RS_Erly.B 7613.JPG,0,2.0286673e-06,0,0,0,0,0
+Tomato_Early_blight/5d89c2ab-31d9-4f0a-bd00-2c2475b2a037___RS_Erly.B 9377.JPG,0,0.0007655724,0,0,0,0,0
+Tomato_healthy/d5633146-eac5-49e6-a6b4-8562aa7d1a1f___GH_HL Leaf 283.1.JPG,1,0.99996156,1,1,1,1,1
+Tomato_healthy/e0d2d9f6-b29e-4cd8-8c2b-7d462271ceb3___RS_HL 9787.JPG,1,0.9963723,1,1,1,1,1
+Tomato_Early_blight/5bb67c87-9449-4365-aad2-0763164a608b___RS_Erly.B 7460.JPG,0,0.00012294523,0,0,0,0,0
+Tomato_healthy/8140c767-937d-450c-8070-2936aeb73834___GH_HL Leaf 439.1.JPG,1,0.99699205,1,1,1,1,1
+Tomato_healthy/89787310-40fb-4d46-9b4b-5f8426e26ccf___GH_HL Leaf 442.1.JPG,1,0.9985768,1,1,1,1,1
+Tomato_healthy/c41aefc3-843c-49c9-8c8f-15c0e1dbc507___RS_HL 9857.JPG,1,0.96506745,1,1,1,1,1
+Tomato_healthy/cbda1b76-250a-4bce-aa3d-1b04feeca6d7___RS_HL 9707.JPG,1,0.99984616,1,1,1,1,1
+Tomato_Early_blight/3271f296-5264-4600-94e0-bde6cf1a2b42___RS_Erly.B 8300.JPG,0,0.0005054853,0,0,0,0,0
+Tomato_healthy/db467743-857b-42b3-ab2a-a80e90467a99___RS_HL 0570.JPG,1,0.9976645,1,1,1,1,1
+Tomato_Early_blight/748ed7a9-9044-49d2-943d-8c82a1763c55___RS_Erly.B 8230.JPG,0,1.2331788e-05,0,0,0,0,0
+Tomato_Early_blight/f26a0950-0a68-4850-8945-a8aca58da4fa___RS_Erly.B 7505.JPG,0,5.4871376e-05,0,0,0,0,0
+Tomato_healthy/2c22b17b-e914-453a-a379-15b29fe294b0___RS_HL 9720.JPG,1,0.999045,1,1,1,1,1
+Tomato_Early_blight/e87f8d6a-9728-4d12-b6b3-e07c77db939b___RS_Erly.B 9576.JPG,0,0.00023823147,0,0,0,0,0
+Tomato_Early_blight/f9f35406-f925-4c34-a1f5-0f73563033a0___RS_Erly.B 7570.JPG,0,0.0002469365,0,0,0,0,0
+Tomato_healthy/f81def4f-22a7-4036-bfab-51b245f4a2ab___RS_HL 0055.JPG,1,0.9940474,1,1,1,1,1
+Tomato_Early_blight/47c05777-ef2f-4baf-8f1a-61ab067a4627___RS_Erly.B 7350.JPG,0,0.0016660199,0,0,0,0,0
+Tomato_healthy/f60f6c8b-54f7-4002-b26d-636037912c4d___RS_HL 9956.JPG,1,0.9977696,1,1,1,1,1
+Tomato_healthy/cbd86fc5-7f88-4984-a1ed-445de8b76573___GH_HL Leaf 354.1.JPG,1,0.99990433,1,1,1,1,1
+Tomato_healthy/ce303601-b655-483c-9778-3cbd317606be___RS_HL 0163.JPG,1,0.999634,1,1,1,1,1
+Tomato_healthy/c7f91fa4-3769-45ef-a494-1669ee62ee7a___RS_HL 9812.JPG,1,0.99122846,1,1,1,1,1
+Tomato_Early_blight/30542417-544f-4bd5-9fa6-bdeb844c11a4___RS_Erly.B 6454.JPG,0,9.984002e-05,0,0,0,0,0
+Tomato_Early_blight/df721edd-686e-4bb8-a05b-e8c67743c8ca___RS_Erly.B 8265.JPG,0,4.2910764e-05,0,0,0,0,0
+Tomato_Early_blight/d354267e-4855-4197-a18a-668d706db705___RS_Erly.B 7405.JPG,0,0.0007546049,0,0,0,0,0
+Tomato_Early_blight/0621aab4-b9fd-4012-b0a6-ba72e63cd87d___RS_Erly.B 8220.JPG,0,0.00376714,0,0,0,0,0
+Tomato_Early_blight/7c1dc810-54ee-4442-86d5-6994d4736d92___RS_Erly.B 6430.JPG,0,3.4020373e-05,0,0,0,0,0
+Tomato_Early_blight/10fedb70-9786-4623-a32b-97a622037511___RS_Erly.B 7796.JPG,0,0.0013871851,0,0,0,0,0
+Tomato_Early_blight/9b617d8b-b252-4a29-9af5-10ea563eb785___RS_Erly.B 7707.JPG,0,0.21132024,0,0,0,0,0
+Tomato_Early_blight/375a4113-c296-4b3a-897b-da6f4ac660dc___RS_Erly.B 6408.JPG,0,0.0002738864,0,0,0,0,0
+Tomato_Early_blight/ab1f0275-f2db-4dcf-befb-8921c6101b80___RS_Erly.B 7596.JPG,0,0.0060303146,0,0,0,0,0
+Tomato_Early_blight/f0763973-1898-4ae6-9350-c9b61976c600___RS_Erly.B 6456.JPG,0,4.447632e-06,0,0,0,0,0
+Tomato_healthy/2d9352d7-2509-40a1-be35-01404448266c___RS_HL 9805.JPG,1,0.99933934,1,1,1,1,1
+Tomato_Early_blight/d0efac0c-12e0-4481-bf88-a99d9407b31b___RS_Erly.B 6466.JPG,0,0.0001114428,0,0,0,0,0
+Tomato_healthy/7188d286-5201-40b6-925a-52af6e6c7c03___GH_HL Leaf 479.1.JPG,1,0.99902046,1,1,1,1,1
+Tomato_healthy/15daad17-78e9-45d2-9054-5a76221f6c1e___GH_HL Leaf 246.JPG,1,0.99988747,1,1,1,1,1
+Tomato_healthy/69a348e0-b426-42bd-ba09-a8bb067430e5___RS_HL 0016.JPG,1,0.995806,1,1,1,1,1
+Tomato_healthy/dea347a1-4303-48e1-8db0-997d084e6bd0___RS_HL 9724.JPG,1,0.9942102,1,1,1,1,1
+Tomato_Early_blight/fbc07887-0306-4f85-9de9-ebb68a87753a___RS_Erly.B 7456.JPG,0,0.00019780966,0,0,0,0,0
+Tomato_Early_blight/1bff3ab2-9e99-4d4b-ad0e-acd943324050___RS_Erly.B 6460.JPG,0,8.79675e-05,0,0,0,0,0
+Tomato_Early_blight/e7120235-6ae1-4642-8ec8-a16812aedce5___RS_Erly.B 9507.JPG,0,0.00025960588,0,0,0,0,0
+Tomato_healthy/e5e65db7-de7e-4dc7-a480-9bd7092ccf69___RS_HL 0222.JPG,1,0.9970124,1,1,1,1,1
+Tomato_healthy/50653809-a548-4b7e-898d-6e3dac85ac8d___RS_HL 9855.JPG,1,0.99351543,1,1,1,1,1
+Tomato_healthy/83781ea3-eaed-467a-9147-678002262295___RS_HL 0330.JPG,1,0.9935094,1,1,1,1,1
+Tomato_Early_blight/ef68398c-ec92-4e44-961a-5ec1a29d3c28___RS_Erly.B 9620.JPG,0,9.875289e-07,0,0,0,0,0
+Tomato_healthy/5d1894ec-b384-4a2a-951c-0ef866776500___GH_HL Leaf 523.4.JPG,1,0.997195,1,1,1,1,1
+Tomato_Early_blight/e31c2f10-8b8d-4aec-9bc7-764d2995ebec___RS_Erly.B 7398.JPG,0,0.001247461,0,0,0,0,0
+Tomato_healthy/38f54137-3e02-48fb-9fc1-0d444a13c40b___GH_HL Leaf 456.JPG,1,0.9998904,1,1,1,1,1
+Tomato_Early_blight/8a13da5b-4bc2-485a-962d-df8c6634ea00___RS_Erly.B 7519.JPG,0,1.855019e-05,0,0,0,0,0
+Tomato_healthy/2a99d5af-218f-4332-a8ce-505301abdbfe___RS_HL 9693.JPG,1,0.9996203,1,1,1,1,1
+Tomato_Early_blight/36c17d6d-9e00-4e7c-bf14-eaadb64b508d___RS_Erly.B 7641.JPG,0,7.44168e-05,0,0,0,0,0
+Tomato_healthy/6d6f479a-d165-46b3-95d8-43c4778c23f9___GH_HL Leaf 205.1.JPG,1,0.9999929,1,1,1,1,1
+Tomato_healthy/973bc347-b335-4333-8536-82db4a41fa6c___RS_HL 0142.JPG,1,0.91532326,1,1,1,1,1
+Tomato_Early_blight/e803b217-d9a9-4b0d-9ea1-679145625159___RS_Erly.B 9571.JPG,0,4.868474e-06,0,0,0,0,0
+Tomato_Early_blight/1e02dbef-ecc2-4c1b-ae5a-b90057505574___RS_Erly.B 9475.JPG,0,6.974463e-05,0,0,0,0,0
+Tomato_healthy/b3813caa-82f2-4b9b-a5ef-a9f0db6f08bf___GH_HL Leaf 466.JPG,1,0.99910325,1,1,1,1,1
+Tomato_healthy/651c7556-f25e-46b9-97db-4793a2a3b642___RS_HL 0219.JPG,1,0.99976563,1,1,1,1,1
+Tomato_Early_blight/164f6427-eeed-42da-bb51-ec07a57840dc___RS_Erly.B 9372.JPG,0,0.0003273202,0,0,0,0,0
+Tomato_healthy/71c4512d-05ba-456f-ba4e-f2861b7e7837___RS_HL 0390.JPG,1,0.998197,1,1,1,1,1
+Tomato_healthy/6550c4ca-9494-4de5-8909-d0cdab8f0892___RS_HL 0401.JPG,1,0.9999122,1,1,1,1,1
+Tomato_healthy/bb9683d5-9302-4525-bd77-05153f65ffa3___RS_HL 0623.JPG,1,0.9844061,1,1,1,1,1
+Tomato_Early_blight/f88be630-f853-48f8-b546-a2f7966368a2___RS_Erly.B 7418.JPG,0,0.00041711234,0,0,0,0,0
+Tomato_healthy/a9c274c1-698c-4840-984b-8cb34e7ae97b___RS_HL 0224.JPG,1,0.9941511,1,1,1,1,1
+Tomato_Early_blight/eb2537b2-d6fa-4c70-b919-f90bbe2c65f2___RS_Erly.B 7605.JPG,0,0.040466253,0,0,0,0,0
+Tomato_healthy/2503cc16-ff09-4437-9d4b-4316e2c32764___GH_HL Leaf 235.JPG,1,0.9961688,1,1,1,1,1
+Tomato_Early_blight/d3fd3d9c-60ba-432c-a4a7-049f014ecace___RS_Erly.B 7696.JPG,0,0.002112976,0,0,0,0,0
+Tomato_healthy/1b477a6a-aa09-4c12-ad17-fbbc08cd76da___GH_HL Leaf 386.JPG,1,0.9998353,1,1,1,1,1
+Tomato_Early_blight/957be08a-9b4f-4c28-9908-622fdb996f1c___RS_Erly.B 7591.JPG,0,0.00019826228,0,0,0,0,0
+Tomato_healthy/e8ccc10e-1991-4cd9-8419-fc3857f96867___RS_HL 0550.JPG,1,0.99989325,1,1,1,1,1
+Tomato_Early_blight/0cd2270f-87f8-45b5-a4af-19fa34b2acaa___RS_Erly.B 9567.JPG,0,0.00082165474,0,0,0,0,0
+Tomato_healthy/18fa8f7f-ef94-4a3b-9c79-5f4362323134___RS_HL 9977.JPG,1,0.9996282,1,1,1,1,1
+Tomato_Early_blight/c98f4286-f846-4c26-b74f-9859de9699e6___RS_Erly.B 9607.JPG,0,0.0006240506,0,0,0,0,0
+Tomato_Early_blight/3a8ed6b0-1566-4ab1-b0e2-6a670dfca65a___RS_Erly.B 7653.JPG,0,0.0043619433,0,0,0,0,0
+Tomato_Early_blight/8e4238dc-b4fd-46d0-8892-965e64dad7ab___RS_Erly.B 9404.JPG,0,2.7608261e-05,0,0,0,0,0
+Tomato_Early_blight/dc474f67-5e4c-4c60-b1fd-aaafea2bc34c___RS_Erly.B 9519.JPG,0,7.1608054e-05,0,0,0,0,0
+Tomato_Early_blight/a67b9ba1-99ff-4826-8f7b-1b89ca61980e___RS_Erly.B 7597.JPG,0,0.0028850946,0,0,0,0,0
+Tomato_Early_blight/a3611dae-1359-41af-b506-0b012c37a451___RS_Erly.B 7368.JPG,0,2.1726926e-05,0,0,0,0,0
+Tomato_healthy/91b86c29-60fb-4383-8bc3-8e06cb5519f2___RS_HL 0283.JPG,1,0.97815144,1,1,1,1,1
+Tomato_Early_blight/04e38351-80bc-4260-8a4d-187f7817c3e5___RS_Erly.B 7439.JPG,0,0.00016174541,0,0,0,0,0
+Tomato_healthy/ed6f80a2-c69f-4d33-ad3d-ef2186aa1db1___RS_HL 9669.JPG,1,0.99353266,1,1,1,1,1
+Tomato_healthy/0d91db63-181b-4c3a-939b-181cc812e466___RS_HL 0308.JPG,1,0.9963734,1,1,1,1,1
+Tomato_healthy/d1750517-689b-4372-a717-6b81c0dd64b0___GH_HL Leaf 262.JPG,1,0.99991757,1,1,1,1,1
+Tomato_healthy/225003c5-d8a1-48ce-b315-42df4b99c51a___RS_HL 0464.JPG,1,0.9979959,1,1,1,1,1
+Tomato_healthy/14d46dfe-5348-428c-af6b-82b6625ce6c3___GH_HL Leaf 483.1.JPG,1,0.9875645,1,1,1,1,1
+Tomato_healthy/fc22b565-e97b-454d-8792-fd945d1badc5___RS_HL 9880.JPG,1,0.99709636,1,1,1,1,1
+Tomato_healthy/b114c6fb-8ce0-4342-8e31-00ad83c1e1a5___RS_HL 0358.JPG,1,0.98449385,1,1,1,1,1
+Tomato_Early_blight/5870b25f-914c-4dae-aaf5-88d48cb90803___RS_Erly.B 7774.JPG,0,0.011577685,0,0,0,0,0
+Tomato_Early_blight/d8754b7f-53a4-4e69-8f54-1ec9f7581799___RS_Erly.B 6436.JPG,0,0.00035824176,0,0,0,0,0
+Tomato_healthy/caab6cf8-07a8-422a-84e9-3311f85d2427___RS_HL 0455.JPG,1,0.9976759,1,1,1,1,1
+Tomato_healthy/6b53630d-c9df-4e67-a490-b1835772d9a0___GH_HL Leaf 450.2.JPG,1,0.99833274,1,1,1,1,1
+Tomato_Early_blight/7e236dc3-40e2-4ff9-8356-4fb7a3fcc0ff___RS_Erly.B 6426.JPG,0,9.830076e-06,0,0,0,0,0
+Tomato_healthy/e33cde2d-5103-48aa-bb82-490aa779312c___GH_HL Leaf 515.2.JPG,1,0.99994195,1,1,1,1,1
+Tomato_Early_blight/5bd6338a-0f10-457b-a7bd-69f2ee7c6504___RS_Erly.B 9534.JPG,0,0.0004008743,0,0,0,0,0
+Tomato_healthy/47a87555-1411-43a3-85d2-5fb241ec089d___GH_HL Leaf 177.2.JPG,1,0.9999435,1,1,1,1,1
+Tomato_Early_blight/48dd3efc-400d-4b81-a569-13a51083df58___RS_Erly.B 7718.JPG,0,0.028834704,0,0,1,1,0
+Tomato_Early_blight/fb2aaea3-f1cd-49c3-aa02-b640c62e59f5___RS_Erly.B 9389.JPG,0,0.0002747686,0,0,0,0,0
+Tomato_healthy/1d1221b5-1a59-43bb-a616-8f7a404785b6___RS_HL 0451.JPG,1,0.9999745,1,1,1,1,1
+Tomato_healthy/83917dc9-aad9-4362-840e-24daab278519___RS_HL 0354.JPG,1,0.9996537,1,1,1,1,1
+Tomato_healthy/fc5c5672-d1e5-4374-bd99-608d95609a7f___RS_HL 0474.JPG,1,0.9998027,1,1,1,1,1
+Tomato_healthy/bc0e8e3d-0cd4-4650-ac73-c099a0b75d4e___GH_HL Leaf 426.1.JPG,1,0.9999137,1,1,1,1,1
+Tomato_Early_blight/680b86dc-14e0-4668-95c8-776193015146___RS_Erly.B 7854.JPG,0,0.0012172249,0,0,0,0,0
+Tomato_Early_blight/e81dfd96-227c-41a7-8cf8-dbc14f2e4b33___RS_Erly.B 7407.JPG,0,0.0011303362,0,0,0,0,0
+Tomato_healthy/a7abffa7-2c5e-4bc2-ab36-450ef1129f37___RS_HL 9856.JPG,1,0.9696279,1,1,1,1,1
+Tomato_Early_blight/6efab540-3bb1-47fd-b55f-ed447305f500___RS_Erly.B 7397.JPG,0,2.117279e-05,0,0,0,0,0
+Tomato_Early_blight/407d9731-c2d8-48c1-8712-9719c185791c___RS_Erly.B 9496.JPG,0,4.566451e-05,0,0,0,0,0
+Tomato_healthy/b593dd4e-e792-4469-a855-109e9edbe1ce___RS_HL 9796.JPG,1,0.99901104,1,1,1,1,1
+Tomato_healthy/46ff56ce-bf5d-48b9-89d8-d096a288f62b___RS_HL 9630.JPG,1,0.9893447,1,1,1,1,1
+Tomato_Early_blight/aea7d3be-648a-4e1b-932a-b0058b085a7a___RS_Erly.B 9517.JPG,0,2.0357942e-05,0,0,0,0,0
+Tomato_healthy/ec2ace5b-0368-4012-a46e-21236926193c___RS_HL 0086.JPG,1,0.99404377,1,1,1,1,1
+Tomato_Early_blight/5ac465b8-86c9-469a-a656-add4ab1f14e4___RS_Erly.B 6473.JPG,0,0.0009165032,0,0,0,0,0
+Tomato_healthy/8328f7fb-5929-4920-921a-ae9a24db66c2___RS_HL 0597.JPG,1,0.99774396,1,1,1,1,1
+Tomato_Early_blight/d0b75b16-bdf9-4e9d-bac9-47bf98c6258a___RS_Erly.B 6416.JPG,0,1.7572202e-05,0,0,0,0,0
+Tomato_healthy/3f1beda2-534d-4970-b33e-99c43c1ee930___GH_HL Leaf 219.1.JPG,1,0.99991506,1,1,1,1,1
+Tomato_healthy/d6587652-47aa-4518-9534-468194f22953___RS_HL 0595.JPG,1,0.9992988,1,1,1,1,1
+Tomato_healthy/92d84132-33f5-4d01-9b3d-797a5dcaeccd___RS_HL 0315.JPG,1,0.9997079,1,1,1,1,1
+Tomato_Early_blight/dc4cc3e3-0181-48e9-93a2-7c019df0e04b___RS_Erly.B 9513.JPG,0,0.0011319742,0,0,0,0,0
+Tomato_Early_blight/43e84adf-0897-47dc-97a4-94ef0e83eef5___RS_Erly.B 6399.JPG,0,0.00061005657,0,0,0,0,0
+Tomato_healthy/27c1515c-743f-4f4d-8342-fbe3cee29e7e___RS_HL 0344.JPG,1,0.9938186,1,1,1,1,1
+Tomato_healthy/e7ab090d-f32a-46c2-b3a2-919d76437fee___RS_HL 0207.JPG,1,0.9999453,1,1,1,1,1
+Tomato_Early_blight/c87a666a-07bb-44cc-952a-33d69f075e14___RS_Erly.B 7631.JPG,0,6.6185945e-05,0,0,0,0,0
+Tomato_healthy/f2b8486a-71c9-43e2-8eb6-36476905dd40___GH_HL Leaf 346.JPG,1,0.9999711,1,1,1,1,1
+Tomato_Early_blight/801083ae-26f9-4a9a-9e9a-f73fb18b67e5___RS_Erly.B 7363.JPG,0,5.6653535e-05,0,0,0,0,0
+Tomato_Early_blight/00e7c4b2-3005-4558-9cfa-235e356cb7a8___RS_Erly.B 7844.JPG,0,0.006675628,0,0,0,0,0
+Tomato_Early_blight/c163bdbd-0c60-44da-be29-a1d0cad71b72___RS_Erly.B 8343.JPG,0,5.3652057e-06,0,0,0,0,0
+Tomato_Early_blight/3a54f866-42a6-4ad8-8752-97c62aa1bc18___RS_Erly.B 6485.JPG,0,0.0003402715,0,0,0,0,0
+Tomato_healthy/c296246d-42ab-4274-9037-df2470e2d3a5___RS_HL 0085.JPG,1,0.9994453,1,1,1,1,1
+Tomato_Early_blight/7de91b8f-80f1-41bc-af89-2cf58a89276b___RS_Erly.B 7805.JPG,0,0.00083264965,0,0,0,0,0
+Tomato_Early_blight/3889a459-3e30-4345-83e1-57c68b32af30___RS_Erly.B 7638.JPG,0,0.00055722834,0,0,0,0,0
+Tomato_Early_blight/4deeae7f-b339-4d5b-969c-b69ea27c1636___RS_Erly.B 7736.JPG,0,0.0034030068,0,0,0,0,0
+Tomato_healthy/8398397b-eae0-4e7b-83ee-44c42c67a79c___RS_HL 0631.JPG,1,0.99863255,1,1,1,1,1
+Tomato_Early_blight/cef9fa90-aca2-4354-b79e-2486409ac685___RS_Erly.B 7563.JPG,0,0.00040961165,0,0,0,0,0
+Tomato_Early_blight/c0caae76-1327-4d16-95dd-138603f7573b___RS_Erly.B 8362.JPG,0,6.371979e-05,0,0,0,0,0
+Tomato_healthy/5216e02b-891f-4b00-9768-73f13e6d8ebf___GH_HL Leaf 433.1.JPG,1,0.99947315,1,1,1,1,1
+Tomato_healthy/1bd9f661-9b9c-4faf-80ab-86a8a64a8bc2___RS_HL 0271.JPG,1,0.99880075,1,1,1,1,1
+Tomato_healthy/ae17a302-03cb-48c7-aee2-6d9a859ce5dc___RS_HL 9811.JPG,1,0.6477783,1,1,0,0,1
+Tomato_healthy/92482fe8-95b5-48b9-b32e-eadc3ab6ac59___RS_HL 9901.JPG,1,0.9987695,1,1,1,1,1
+Tomato_healthy/2fb5c266-b7ec-4b31-91b4-3f2dc9b0cdcb___RS_HL 0147.JPG,1,0.9995778,1,1,1,1,1
+Tomato_Early_blight/e332b0b1-ed0c-49b0-aad2-da29a8636126___RS_Erly.B 9418.JPG,0,0.0003604486,0,0,0,0,0
+Tomato_Early_blight/7b085d56-6867-4946-8208-5823afeba034___RS_Erly.B 7384.JPG,0,1.9666062e-05,0,0,0,0,0
+Tomato_Early_blight/79c34498-d83f-4afd-a339-074b4dbb20bd___RS_Erly.B 8450.JPG,0,8.5322245e-06,0,0,0,0,0
+Tomato_healthy/9c84597a-72a3-4e91-9203-92de6090462b___RS_HL 0040.JPG,1,0.9979527,1,1,1,1,1
+Tomato_Early_blight/eaaea397-5e49-47e8-adad-f9a17e1cce65___RS_Erly.B 6487.JPG,0,0.0006412452,0,0,0,0,0
+Tomato_healthy/7f5c8018-c4c3-4471-aa30-defe910ea3d9___GH_HL Leaf 444.1.JPG,1,0.9999429,1,1,1,1,1
+Tomato_Early_blight/535c3c4f-c082-4dd7-a98b-2e16cb377d89___RS_Erly.B 7770.JPG,0,0.00013253622,0,0,0,0,0
+Tomato_Early_blight/22b8de0e-636d-4407-a270-ef3614c33227___RS_Erly.B 8257.JPG,0,3.7160404e-05,0,0,0,0,0
+Tomato_healthy/5f11bef5-6b09-4a9c-b0e1-6dfdd16f42d3___GH_HL Leaf 457.JPG,1,0.9999881,1,1,1,1,1
+Tomato_Early_blight/0bd357fe-1e54-4c65-979c-e894e0b8a3aa___RS_Erly.B 8328.JPG,0,0.00014276145,0,0,0,0,0
+Tomato_healthy/57cc95ac-1fae-4959-ba16-d65c3db753d1___RS_HL 0312.JPG,1,0.99948823,1,1,1,1,1
+Tomato_healthy/9ed00c97-7867-4e6f-a274-f2bad77ecfaf___GH_HL Leaf 515.1.JPG,1,0.9999607,1,1,1,1,1
+Tomato_healthy/525c2813-206e-40ee-80a2-83b56ef45b13___RS_HL 0547.JPG,1,0.9999008,1,1,1,1,1
+Tomato_Early_blight/3253ff4e-90ab-475a-89d2-f99875c53367___RS_Erly.B 8356.JPG,0,0.008069473,0,0,0,0,0
+Tomato_healthy/a90b4d5b-86f9-48ae-9ede-ae3ac462f9bc___RS_HL 9872.JPG,1,0.9990214,1,1,1,1,1
+Tomato_healthy/c49577fa-06ce-40f1-ab69-ff21836b5061___GH_HL Leaf 277.2.JPG,1,0.9999958,1,1,1,1,1
+Tomato_healthy/460909e5-dd8c-48f9-9a06-6daa2b3d0529___RS_HL 0341.JPG,1,0.997927,1,1,1,1,1
+Tomato_Early_blight/eaf0d111-089a-4808-a34c-dd40e3bb4db4___RS_Erly.B 8393.JPG,0,1.1893018e-05,0,0,0,0,0
+Tomato_healthy/8eb8512f-fbbe-4415-832a-52e58e3cde9e___RS_HL 0003.JPG,1,0.9988995,1,1,1,1,1
+Tomato_Early_blight/0b494c44-8cd0-4491-bdfd-8a354209c3ae___RS_Erly.B 9561.JPG,0,5.9805232e-05,0,0,0,0,0
+Tomato_Early_blight/4a352896-5a0f-4e42-aba1-f06045d5b531___RS_Erly.B 7765.JPG,0,0.0028921952,0,0,0,0,0
+Tomato_healthy/51e66b4b-c192-432f-bc52-d1c86a8da427___GH_HL Leaf 397.JPG,1,0.99945575,1,1,1,1,1
+Tomato_Early_blight/34044338-c693-4604-8764-35eaece11e56___RS_Erly.B 9483.JPG,0,0.0004288504,0,0,0,0,0
+Tomato_Early_blight/b6611980-ad87-4121-a6d0-b648b946b432___RS_Erly.B 8426.JPG,0,0.0005098814,0,0,0,0,0
+Tomato_Early_blight/2bdecb58-7e31-4129-83ff-125b7a31c0f6___RS_Erly.B 9506.JPG,0,0.00034999655,0,0,0,0,0
+Tomato_healthy/d06e33fb-58bf-440f-9dbc-a1ceec9abaea___GH_HL Leaf 383.JPG,1,0.999995,1,1,1,1,1
+Tomato_healthy/461aa22a-be16-4dc8-9d60-45c38eabe504___RS_HL 0501.JPG,1,0.99919593,1,1,1,1,1
+Tomato_healthy/b9046af2-28a7-4546-9107-1ae6d0bb7de7___RS_HL 0174.JPG,1,0.9997249,1,1,1,1,1
+Tomato_healthy/fb73cd43-aa32-4aba-978f-034c9c809c25___RS_HL 9749.JPG,1,0.9989341,1,1,1,1,1
+Tomato_Early_blight/eabc47ee-5023-476b-9992-53baa566d270___RS_Erly.B 7757.JPG,0,0.0016915365,0,0,0,0,0
+Tomato_healthy/41b01db4-dcc7-4f71-8d24-11a581577f71___RS_HL 9715.JPG,1,0.99994946,1,1,1,1,1
+Tomato_Early_blight/f7ab79a6-43d3-4ece-9461-43742519a221___RS_Erly.B 8290.JPG,0,9.496659e-05,0,0,0,0,0
+Tomato_Early_blight/7828bbde-4f60-441e-be89-6cedd12f1c1c___RS_Erly.B 7830.JPG,0,3.5052624e-05,0,0,0,0,0
+Tomato_Early_blight/bbcccb3c-bcf2-4dc9-b2e2-6aecd86f52d5___RS_Erly.B 8370.JPG,0,5.0967537e-05,0,0,0,0,0
+Tomato_Early_blight/9a86409c-60ef-4fb5-9783-665065eb5229___RS_Erly.B 7697.JPG,0,0.0014762551,0,0,0,0,0
+Tomato_healthy/54059d2e-8903-4cf1-9856-676620a5be93___GH_HL Leaf 484.JPG,1,0.99813753,1,1,1,1,1
+Tomato_healthy/397c68cc-c2f8-4a52-8468-557c8181bc9e___GH_HL Leaf 247.JPG,1,0.9982544,1,1,1,1,1
+Tomato_healthy/50c710e2-ad13-4b3a-a829-65d51ead21ff___GH_HL Leaf 269.JPG,1,0.999668,1,1,1,1,1
+Tomato_Early_blight/31e2b9eb-6005-493f-b1c7-293f3dd309dc___RS_Erly.B 7859.JPG,0,0.00013024501,0,0,0,0,0
+Tomato_healthy/0aacdad5-c9b9-4309-96e3-0797bbed1375___RS_HL 9836.JPG,1,0.9816406,1,1,1,1,1
+Tomato_healthy/d9bb47b1-fa25-49fb-9b30-df7a7db48f8d___GH_HL Leaf 290.JPG,1,0.9998642,1,1,1,1,1
+Tomato_healthy/7141e8d1-1554-4030-85dc-be5e984eb6ef___GH_HL Leaf 471.JPG,1,0.9995576,1,1,1,1,1
+Tomato_healthy/689696df-e7cd-4c53-9559-3b16f48c3788___RS_HL 0256.JPG,1,0.99853736,1,1,1,1,1
+Tomato_healthy/0d70d565-520e-474c-85c1-ab478c9f1d4b___GH_HL Leaf 203.1.JPG,1,0.9987926,1,1,1,1,1
+Tomato_Early_blight/b0bc0b85-fce9-43cc-87d1-481d4a107b5c___RS_Erly.B 9451.JPG,0,0.00020451297,0,0,0,0,0
+Tomato_healthy/6e3fca10-be50-4074-ada4-3122e864d4e0___GH_HL Leaf 294.1.JPG,1,0.9999457,1,1,1,1,1
+Tomato_Early_blight/29f5538a-fda9-4040-81c2-02269a45ad68___RS_Erly.B 7670.JPG,0,0.0021740133,0,0,0,0,0
+Tomato_Early_blight/30901e71-e656-4e7e-b3ec-0f813c307b88___RS_Erly.B 9396.JPG,0,0.005600418,0,0,0,0,0
+Tomato_healthy/0782c04b-2a91-4e10-89a7-cf3d3e48be82___RS_HL 9645.JPG,1,0.9861136,1,1,1,1,1
+Tomato_Early_blight/ef1bea6d-41dd-4f88-9a5e-854abf1a5101___RS_Erly.B 9539.JPG,0,2.580687e-05,0,0,0,0,0
+Tomato_healthy/82df832d-43d4-41c5-97b8-baf8ff9c658c___RS_HL 9917.JPG,1,0.9892639,1,1,1,1,1
+Tomato_healthy/d84b65fd-6841-435f-9c9f-2ba8afe2f62a___RS_HL 0541.JPG,1,0.99965787,1,1,1,1,1
+Tomato_Early_blight/398d72f7-db26-4138-9364-eb506f9495f4___RS_Erly.B 9450.JPG,0,0.000100958816,0,0,0,0,0
+Tomato_Early_blight/d4a47a64-0c10-4a43-8712-4eee11c8cf1b___RS_Erly.B 9524.JPG,0,5.93104e-06,0,0,0,0,0
+Tomato_Early_blight/d59a0542-4c2a-441b-8566-e1f741e917d4___RS_Erly.B 6437.JPG,0,0.00016949559,0,0,0,0,0
+Tomato_healthy/4e3e2f5a-04a7-4142-aad1-acfa13344e33___GH_HL Leaf 358.JPG,1,0.9999503,1,1,1,1,1
+Tomato_Early_blight/49c8f57f-3418-45db-b807-6192c20dfc6a___RS_Erly.B 7784.JPG,0,0.0074397055,0,0,0,0,0
+Tomato_Early_blight/1e503089-ae6a-4340-8c3c-f44cbaa6cf6f___RS_Erly.B 8264.JPG,0,2.7695127e-05,0,0,0,0,0
+Tomato_healthy/12a3a4c8-0f82-419c-9a7f-0fc6d261299a___RS_HL 9988.JPG,1,0.9497017,1,1,1,1,1
+Tomato_Early_blight/e20f17f5-507c-45a8-8f6e-fcd76b29e564___RS_Erly.B 7694.JPG,0,0.0006243022,0,0,0,0,0
+Tomato_healthy/81024038-40ff-40c4-b8f4-4a48b08032e4___RS_HL 0301.JPG,1,0.9999758,1,1,1,1,1
+Tomato_Early_blight/c684414e-2c2b-4d12-bca0-2a5fb271e1da___RS_Erly.B 8425.JPG,0,0.0007021731,0,0,0,0,0
+Tomato_healthy/164d5472-31c5-4145-b30a-93198436539d___RS_HL 0103.JPG,1,0.99328184,1,1,1,1,1
+Tomato_healthy/0c8c9c80-b7e0-47a7-81d3-b5a2174e545d___GH_HL Leaf 496.1.JPG,1,0.99219394,1,1,1,1,1
+Tomato_healthy/5853fc45-5ce0-4b2c-a36e-18eda75a97c6___RS_HL 9632.JPG,1,0.9984343,1,1,1,1,1
+Tomato_Early_blight/f91230c1-b28c-46fe-ab7a-329fdb689a02___RS_Erly.B 9439.JPG,0,0.0013283032,0,0,0,0,0
+Tomato_Early_blight/b857a91a-c6e2-4d47-a025-5a5c3254e0a2___RS_Erly.B 7662.JPG,0,0.00062809075,0,0,0,0,0
+Tomato_healthy/0eb4ba9a-6626-4e46-b561-c226b495073d___RS_HL 9862.JPG,1,0.9998359,1,1,1,1,1
+Tomato_Early_blight/bc351ae2-a270-4e17-aff9-b1f559f665f3___RS_Erly.B 7634.JPG,0,0.00015824447,0,0,0,0,0
+Tomato_healthy/4b9bc37a-a9af-4e3f-a4e4-1e6cfb79c673___RS_HL 0262.JPG,1,0.99987864,1,1,1,1,1
+Tomato_Early_blight/56f361f0-4a14-4fc1-acc4-798e6614f8fb___RS_Erly.B 8313.JPG,0,0.00016072749,0,0,0,0,0
+Tomato_Early_blight/4e3c2c95-69ca-41d4-9b08-4e0bb7f425eb___RS_Erly.B 7469.JPG,0,0.00013836315,0,0,0,0,0
+Tomato_Early_blight/0e39c18a-9e04-4f6b-b557-dc0e944d22e5___RS_Erly.B 9501.JPG,0,3.658413e-05,0,0,0,0,0
+Tomato_Early_blight/ea08bf85-06df-41d8-8b09-29feb53cdccf___RS_Erly.B 7486.JPG,0,6.12894e-05,0,0,0,0,0
+Tomato_Early_blight/96418ba8-a05f-4dea-9f8c-d4310ee564be___RS_Erly.B 7620.JPG,0,0.0023431547,0,0,0,0,0
+Tomato_healthy/5b626f17-8c30-4b6e-bd66-8da2b7476326___RS_HL 9851.JPG,1,0.9980469,1,1,1,1,1
+Tomato_healthy/f7069452-9405-45a6-bfb3-f21ea42b9b02___RS_HL 9966.JPG,1,0.88612026,1,1,1,1,1
+Tomato_Early_blight/9e8f1cbd-f128-47f3-b90d-9c8dc1efcb78___RS_Erly.B 7425.JPG,0,0.00020248689,0,0,0,0,0
+Tomato_Early_blight/0208ed52-1b28-4c9c-88e3-4667581e1109___RS_Erly.B 7829.JPG,0,0.008715656,0,0,0,0,0
+Tomato_Early_blight/394ebb8a-49b8-4122-bd81-f3c862491db9___RS_Erly.B 7513.JPG,0,4.866685e-05,0,0,0,0,0
+Tomato_Early_blight/17a09abf-ee69-4d46-ac80-f8608d799b19___RS_Erly.B 7451.JPG,0,0.03247378,0,0,0,0,0
+Tomato_healthy/ca4e96c1-9bf0-49fb-804f-c895905c0584___GH_HL Leaf 210.2.JPG,1,0.99929297,1,1,1,1,1
+Tomato_Early_blight/893b7469-eb50-4567-9292-dc8f7610c311___RS_Erly.B 6442.JPG,0,0.00066082366,0,0,0,0,0
+Tomato_healthy/807ee562-f616-4cf6-a28e-b4db6536a203___RS_HL 0050.JPG,1,0.984547,1,1,1,1,1
+Tomato_healthy/14c040c1-d57c-43b7-9cda-74dff9e6a552___RS_HL 0241.JPG,1,0.99959457,1,1,1,1,1
+Tomato_Early_blight/506f85e7-6f27-40e2-bb9c-5ddb6f35a787___RS_Erly.B 8406.JPG,0,5.682771e-06,0,0,0,0,0
+Tomato_Early_blight/cf8c6e28-201c-4c8e-994f-8dcf98362e64___RS_Erly.B 7651.JPG,0,0.0016252766,0,0,0,0,0
+Tomato_healthy/3ca6e178-acee-4463-9d9f-aa1636eb9df6___RS_HL 0306.JPG,1,0.9970476,1,1,1,1,1
+Tomato_Early_blight/30546f58-8d3a-4318-87d1-322427a12380___RS_Erly.B 7404.JPG,0,0.0007564066,0,0,0,0,0
+Tomato_healthy/c273003c-f52b-4a40-92f5-c1b8e9da53b7___RS_HL 0372.JPG,1,0.9899723,1,1,1,1,1
+Tomato_Early_blight/d3ebceea-8021-4168-85a4-27ef48cdaacb___RS_Erly.B 7857.JPG,0,0.07705286,1,1,0,0,0
+Tomato_Early_blight/38b7f839-7d01-4062-a858-a64b841b7996___RS_Erly.B 7390.JPG,0,0.00013087221,0,0,0,0,0
+Tomato_healthy/67fb6b30-9542-4606-9438-da3e96b6a2d7___GH_HL Leaf 213.2.JPG,1,0.9994417,1,1,1,1,1
+Tomato_healthy/709ca1e9-9c0f-4ebb-a3c1-529675210010___GH_HL Leaf 310.JPG,1,0.99998456,1,1,1,1,1
+Tomato_healthy/a8264fd4-d1e7-4114-b1e1-51b0f141db03___GH_HL Leaf 243.JPG,1,0.99999815,1,1,1,1,1
+Tomato_Early_blight/62394305-3fca-4782-ad4a-b5670fcfac61___RS_Erly.B 7395.JPG,0,0.00017856613,0,0,0,0,0
+Tomato_healthy/3200dbab-2da4-49c9-bd74-34d67e763b22___RS_HL 0562.JPG,1,0.9998378,1,1,1,1,1
+Tomato_Early_blight/a9a349e8-bf20-4495-8db5-70ca9293608d___RS_Erly.B 7367.JPG,0,1.9545578e-05,0,0,0,0,0
+Tomato_Early_blight/48749ece-911d-440f-873d-475e58132969___RS_Erly.B 7479.JPG,0,0.00014858125,0,0,0,0,0
+Tomato_healthy/502bbd0a-8c84-4723-8e16-446655d5563d___RS_HL 0423.JPG,1,0.9996539,1,1,1,1,1
+Tomato_healthy/16c1b712-2c55-4a8d-899f-cc0e725d4835___GH_HL Leaf 314.JPG,1,0.99976087,1,1,1,1,1
+Tomato_Early_blight/9d64c577-43dd-4409-b0ed-f5460bc01dc9___RS_Erly.B 7685.JPG,0,0.0002856255,0,0,0,0,0
+Tomato_Early_blight/77c9e1e4-286a-4ae0-aa62-87f99781a6fa___RS_Erly.B 7864.JPG,0,0.0007055061,0,0,0,0,0
+Tomato_healthy/3767f857-a7b6-4801-b56e-b62e642fc508___RS_HL 0425.JPG,1,0.9997882,1,1,1,1,1
+Tomato_healthy/24069ab0-7106-40d0-bdca-e462a49d34dd___RS_HL 0267.JPG,1,0.9991531,1,1,1,1,1
+Tomato_Early_blight/f40b2786-1a17-46e6-b2cb-4ac1beb386fa___RS_Erly.B 6483.JPG,0,0.0004649074,0,0,0,0,0
+Tomato_Early_blight/0efaac13-1988-48db-aec3-f31df3045b95___RS_Erly.B 8342.JPG,0,7.188261e-05,0,0,0,0,0
+Tomato_healthy/541d6033-1cc7-4c86-a37b-423bc08d25a7___RS_HL 9973.JPG,1,0.99500585,1,1,1,1,1
+Tomato_healthy/1fee5d1d-ab19-43ed-bef2-9547bbd1fdc9___RS_HL 0137.JPG,1,0.9975649,1,1,1,1,1
+Tomato_Early_blight/0114f7b3-7f56-4bef-aa47-7a82da142d4b___RS_Erly.B 7437.JPG,0,4.945094e-06,0,0,0,0,0
+Tomato_healthy/d53448cd-ddd7-4dd6-a657-c60bde629130___RS_HL 0190.JPG,1,0.994732,1,1,1,1,1
+Tomato_Early_blight/964b07f8-2eb7-45b4-9ac8-79ec296b1655___RS_Erly.B 7378.JPG,0,0.0001854723,0,0,0,0,0
+Tomato_Early_blight/4e8e92ba-46f4-4e49-850b-71019f6c8640___RS_Erly.B 6346.JPG,0,0.00017160983,0,0,0,0,0
+Tomato_Early_blight/a5c26ace-e91d-4afc-a958-eee6bbe7aed2___RS_Erly.B 6361.JPG,0,0.00028604572,0,0,0,0,0
+Tomato_Early_blight/e9adf635-754d-4bc3-af3d-4b3e1bd81812___RS_Erly.B 9438.JPG,0,0.0025184974,0,0,0,0,0
+Tomato_Early_blight/d934ba74-0149-457f-b5e7-c11d595f285e___RS_Erly.B 7365.JPG,0,5.485062e-06,0,0,0,0,0
+Tomato_healthy/1421f343-ba3a-424c-ac71-b5eb9ac26c10___GH_HL Leaf 201.JPG,1,0.9999965,1,1,1,1,1
+Tomato_healthy/2b8306e4-7898-4f27-b659-b0061c4c3832___RS_HL 0440.JPG,1,0.9996773,1,1,1,1,1
+Tomato_Early_blight/264bc13b-2bcd-40f8-ae25-23aef0ccdc64___RS_Erly.B 7589.JPG,0,0.0011307051,0,0,0,0,0
+Tomato_Early_blight/e5f8bd02-fa52-4ba0-9074-cb7618adacda___RS_Erly.B 9617.JPG,0,0.00015310111,0,0,0,0,0
+Tomato_healthy/a37b6334-5748-413a-9c7d-85c3ac8edee8___GH_HL Leaf 260.1.JPG,1,0.9999733,1,1,1,1,1
+Tomato_healthy/c60749f0-0791-49ad-a144-503d5e968746___RS_HL 0483.JPG,1,0.9987689,1,1,1,1,1
+Tomato_Early_blight/eb807a4d-9d14-49a0-af1f-1e26b093edff___RS_Erly.B 7409.JPG,0,0.00034411013,0,0,0,0,0
+Tomato_Early_blight/40b67c0a-5dd8-435c-80ed-764593d2147a___RS_Erly.B 7577.JPG,0,0.00015530264,0,0,0,0,0
+Tomato_healthy/b286becf-e2d6-4269-aaf4-e2df25c80cba___RS_HL 0355.JPG,1,0.99758905,1,1,1,1,1
+Tomato_healthy/22356f83-9bb2-4b42-9283-bbf8e0dffba0___RS_HL 0430.JPG,1,0.75580585,1,1,1,1,1
+Tomato_healthy/846276ae-4ccd-45ba-9a46-f913d04a9456___RS_HL 0012.JPG,1,0.99924886,1,1,1,1,1
+Tomato_Early_blight/f7357222-4e77-4c46-a0ff-a17e165a70ff___RS_Erly.B 9619.JPG,0,1.3121939e-05,0,0,0,0,0
+Tomato_Early_blight/1c9e0f1a-7314-449c-9482-9059684ac82d___RS_Erly.B 7840.JPG,0,0.00054552226,0,0,0,0,0
+Tomato_Early_blight/121b3f84-70ed-4d1c-882c-d3204e2af046___RS_Erly.B 8421.JPG,0,0.00020957294,0,0,0,0,0

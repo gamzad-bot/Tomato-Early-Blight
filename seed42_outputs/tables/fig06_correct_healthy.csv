@@ -1,0 +1,4 @@
+Model,True_label,Predicted_label,Confidence,Probability_argmax,Below_threshold,Source
+RF,healthy,healthy,1.0,healthy,False,Validation dataset
+SVM,healthy,healthy,0.9999890823129274,healthy,False,Validation dataset
+GB,healthy,healthy,0.9999743007733877,healthy,False,Validation dataset

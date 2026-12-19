@@ -1,0 +1,4 @@
+Model,Below_threshold,Original_predict_accuracy,Probability_argmax_accuracy,Experimental_flipped_accuracy
+RF,4,99.75,99.75,99.24
+SVM,2,99.75,100.0,99.5
+GB,1,98.99,98.99,99.24

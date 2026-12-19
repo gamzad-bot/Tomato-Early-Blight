@@ -1,0 +1,20 @@
+Author,Model,Accuracy,Precision,Recall,F1,Result_source
+Howard et al. (2019),MobileNetV2,92.5,94.0,91.0,92.5,Published reference - paper Table 13
+Sandler et al. (2020),MobileNet Lite,93.5,94.5,92.5,93.5,Published reference - paper Table 13
+Wspanialy and Moussa,ResNet and modified U-Net,96.0,,,,Published reference - paper Table 13
+Singh et al.,VGG16,80.86,,,,Published reference - paper Table 13
+Sarojadeyi (2022),"Fuzzy-SVM, CNN, R-CNN",96.74,,,,Published reference - paper Table 13
+Elhassouny and Smarandache (2019),MobileNet,90.3,,,,Published reference - paper Table 13
+Chen et al. (2020),B-ARNet,89.0,,,,Published reference - paper Table 13
+Zho et al. (2021),ResNet-50 / SE-ResNet-50,96.81,,,,Published reference - paper Table 13
+Huang et al. (2021),DenseNet121,97.75,97.74,97.75,97.75,Published reference - paper Table 13
+Ningning et al. (2021),ShuffleNetV2,97.25,97.24,97.25,97.25,Published reference - paper Table 13
+Shetty et al. (2022),Multiple Classifiers,96.0,97.0,98.0,98.0,Published reference - paper Table 13
+Omkar et al. (2022),EfficientNetV2B0,97.58,98.0,96.0,97.0,Published reference - paper Table 13
+Mezenner et al. (2022),CNN + SVM,98.25,,,,Published reference - paper Table 13
+Baser et al. (2023),TomConv,98.19,,,,Published reference - paper Table 13
+Original paper,Modified MobileNet,97.0,100.0,93.0,97.0,Published reference - paper Table 13
+This replication,CNN,100.0,100.0,100.0,100.0,30-image subset
+This replication,CNN,100.0,100.0,100.0,100.0,397-image validation
+This replication,Ensemble,100.0,100.0,100.0,100.0,30-image subset
+This replication,Ensemble,99.5,99.49,99.49,99.49,397-image validation

@@ -1,0 +1,16 @@
+Table,Filename,Status
+Table 1,table01_preprocessing.csv,File present
+Table 2,table02_first10.csv,File present
+Table 3,table03_experiment1_RF.csv,Reconstructed experiment output present
+Table 4,table04_experiment1_SVM.csv,Reconstructed experiment output present
+Table 5,table05_experiment1_GB.csv,Reconstructed experiment output present
+Table 6,table06_experiment2_counts.csv,Reconstructed experiment output present
+Table 7,table07_experiment2_metrics.csv,Reconstructed experiment output present
+Table 8,table08_random_forest.csv,File present
+Table 9,table09_svm_gradient_boosting.csv,File present
+Table 10,table10_independent.csv,File present
+Table 11,table11_architecture_comparison.csv,File present
+Table 12,table12_baseline.csv,File present
+Table 13,table13_literature_comparison.csv,File present
+Table 14,table14_state_of_art_comparison.csv,File present
+Table 15,table15_final_parameters.csv,File present

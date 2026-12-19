@@ -1,0 +1,4 @@
+Model,True_label,Predicted_label,Confidence,Probability_argmax,Below_threshold,Source
+RF,healthy,healthy,0.85,healthy,False,Full validation; at least one classifier wrong
+SVM,healthy,healthy,0.9945567820170472,healthy,False,Full validation; at least one classifier wrong
+GB,healthy,early_blight,0.5936418619494,early_blight,True,Full validation; at least one classifier wrong

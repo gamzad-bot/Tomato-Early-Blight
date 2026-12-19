@@ -1,0 +1,13 @@
+Model,Accuracy,Precision,Recall,F1,Result_source
+Modified MobileNet (paper),0.97-1.00,0.93,1.0,0.97,Published reference - paper Table 14
+Deep Learning-based Segmentation,0.92,0.91,0.93,0.92,Published reference - paper Table 14
+PlaNet,0.88,0.87,0.89,0.88,Published reference - paper Table 14
+Radiologist-level Models,0.91,0.9,0.92,0.91,Published reference - paper Table 14
+Deep Learning-based Grading,0.94,0.93,0.95,0.94,Published reference - paper Table 14
+CNN-GRU,0.89,0.88,0.9,0.89,Published reference - paper Table 14
+ResNet,0.93,0.92,0.94,0.93,Published reference - paper Table 14
+InceptionV3,0.9,0.89,0.91,0.9,Published reference - paper Table 14
+EfficientNet,0.92,0.91,0.93,0.92,Published reference - paper Table 14
+MobileNetV2,0.91,0.9,0.92,0.91,Published reference - paper Table 14
+CNN - this replication,1.0,1.0,1.0,1.0,397-image validation
+Ensemble - this replication,0.995,0.9949,0.9949,0.9949,397-image validation

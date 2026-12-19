@@ -1,0 +1,8 @@
+Variant,Epochs,Parameters,Accuracy,Precision,Recall,F1,Macro_F1,Accuracy_change_pp,Precision_change_pp,Recall_change_pp,F1_change_pp
+Full model,10,2686753,98.74,97.54,100.0,98.75,98.74,0.0,0.0,0.0,0.0
+Width multiplier 0.5,10,1134993,97.98,100.0,95.96,97.94,97.98,-0.76,2.46,-4.04,-0.81
+Width multiplier 0.75,10,1810833,98.24,100.0,96.46,98.2,98.24,-0.5,2.46,-3.54,-0.55
+Without Block 1,10,4314753,98.74,100.0,97.47,98.72,98.74,0.0,2.46,-2.53,-0.03
+Without Block 2,10,2631137,99.24,100.0,98.48,99.24,99.24,0.5,2.46,-1.52,0.48
+Simplified softmax head,10,2678436,100.0,100.0,100.0,100.0,100.0,1.26,2.46,0.0,1.25
+Without ImageNet pretraining,10,2686753,50.13,0.0,0.0,0.0,33.39,-48.61,-97.54,-100.0,-98.75

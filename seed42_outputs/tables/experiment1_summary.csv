@@ -1,0 +1,4 @@
+Model,Scope,N,Paper_reported_accuracy,Accuracy,Precision,Recall,F1,Macro_F1
+RF,Held-out validation,397,50.0,87.41,86.27,88.89,87.56,87.4
+SVM,Held-out validation,397,50.0,49.87,49.87,100.0,66.55,33.28
+GB,Held-out validation,397,50.0,86.65,85.71,87.88,86.78,86.65

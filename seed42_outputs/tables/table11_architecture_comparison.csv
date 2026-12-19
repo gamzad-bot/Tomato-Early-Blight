@@ -1,0 +1,14 @@
+Aspect,Custom model,Baseline MobileNet
+Backbone,Modified MobileNetV2,Standard MobileNetV2
+First convolution stride,1,2
+ImageNet pretraining,Yes,Yes
+Custom Block 1,"3x3 Conv, 32 filters",None
+Custom Block 2,"5x5 Conv, 64 filters",None
+Dense layer,"128 units, ReLU",None
+Output,Sigmoid,Sigmoid
+Regularization,L2=0.001,No custom-layer L2
+Dropout,0.5,None
+Training augmentation,Mild then strong,None
+Training strategy,Warm-up and partial fine-tuning,Frozen backbone
+Training epochs,100,10
+Feature extraction,Base GAP and custom GAP,Base GAP

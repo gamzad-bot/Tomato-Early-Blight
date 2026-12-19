@@ -1,0 +1,6 @@
+Image_index,True_label,Predicted_label,Maximum_CAM,Zero_map
+4,healthy,healthy,0.9987147450447083,False
+5,healthy,healthy,0.998607337474823,False
+9,healthy,healthy,0.9965804219245911,False
+0,early_blight,early_blight,0.998285174369812,False
+1,early_blight,early_blight,0.9987364411354065,False

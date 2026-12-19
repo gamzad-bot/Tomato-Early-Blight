@@ -1,0 +1,5 @@
+Metric,Paper,Replication
+Accuracy,60.0,99.0
+Precision,60.0,100.0
+Recall,60.0,98.0
+F1,60.0,98.99

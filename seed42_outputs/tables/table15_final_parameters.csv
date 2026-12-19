@@ -1,0 +1,33 @@
+Model,Parameter,Paper value,Replication value
+CNN,Backbone,MobileNetV2,MobileNetV2
+CNN,First convolution stride,1,1
+CNN,Input size,224x224,224
+CNN,Learning rate,0.001,0.001 warm-up / 0.0001 fine-tuning
+CNN,Optimizer,Adam,Adam
+CNN,Batch size,32,32
+CNN,Epochs,50 in Table 15; 100 in figures,100
+CNN,Dropout,0.5,0.5
+CNN,L2 regularization,0.01 architecture; 0.001 Experiment 3,0.001
+CNN,Activation,"ReLU, Swish, Sigmoid","ReLU, Swish, Sigmoid"
+CNN,Weight initialization,He Normal,He Normal - custom layers
+CNN,Early stopping,Enabled,Disabled to complete 100 epochs
+CNN,Warm-up epochs,Not specified,5
+CNN,Fine-tuning,Described,Last 30 backbone layers; BN frozen
+CNN,Random cropping,Experiment 3,Not implemented in current model
+CNN,Normalization,"[0,1] described","MobileNetV2 [-1,1]"
+RF,Estimators,100,100
+RF,Maximum depth,None,None
+RF,Minimum samples split,2,2
+RF,Minimum samples leaf,1,1
+RF,Criterion,Gini,Gini
+RF,Bootstrap,True,True
+SVM,Kernel,RBF,RBF
+SVM,C,1.0,1.0
+SVM,Gamma,scale,scale
+GB,Estimators,100,100
+GB,Learning rate,0.1,0.1
+GB,Subsample,1.0,1.0
+GB,Loss,Deviance,log_loss
+Ensemble,Weighting,Validation F1 normalized,Validation F1 normalized
+Evaluation,Confidence threshold,Threshold described,0.6
+Evaluation,Low-confidence flipping,Described,Separate exploratory analysis

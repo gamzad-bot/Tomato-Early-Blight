@@ -1,0 +1,5 @@
+Metric,Early blight,Healthy
+True positives,174,170
+False positives,29,24
+True negatives,170,174
+False negatives,24,29

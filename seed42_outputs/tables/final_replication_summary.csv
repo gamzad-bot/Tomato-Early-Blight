@@ -1,0 +1,23 @@
+Parameter,Paper,Replication
+Primary dataset images,1982,1982
+Training images,80%,1585
+Validation images,20%,397
+Validation subset,30,30
+CNN epochs,100,100
+CNN accuracy (%),97.0,100.0
+CNN precision (%),93.0,100.0
+CNN recall (%),100.0,100.0
+CNN F1-score (%),97.0,100.0
+Ensemble validation accuracy (%),Not directly comparable,99.4962
+Ensemble F1 contribution (pp),2.1,-0.5051
+Model parameters,<=4.2 million,2686753
+First convolution stride,1,1
+Raspberry Pi 4 latency (ms),23,Not measured
+Exact cross-split duplicate hashes,Not specified,0
+Potential near-duplicate candidates,Not specified,2
+Baseline accuracy (%),92.5,98.2368
+Independent dataset images,4120,4120
+Independent ensemble accuracy (%),94.5,99.0534
+Independent ensemble precision (%),95.1,98.2339
+Independent ensemble recall (%),93.9,99.9029
+Independent ensemble F1 (%),94.5,99.0614

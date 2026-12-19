@@ -1,0 +1,4 @@
+Model,Paper_accuracy_30,Replication_accuracy_30,Difference_pp,Replication_accuracy_397
+RF,97.0,100.0,3.0,99.75
+SVM,100.0,100.0,0.0,99.75
+GB,100.0,100.0,0.0,98.99

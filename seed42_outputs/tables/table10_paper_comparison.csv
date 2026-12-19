@@ -1,0 +1,8 @@
+Metric,Paper,Replication
+Accuracy (%),94.5,99.05
+Precision (%),95.1,98.23
+Recall (%),93.9,99.9
+F1-score (%),94.5,99.06
+TP Early Blight,1947.0,2058.0
+TN Healthy,1965.0,2023.0
+Total images,4120.0,4120.0

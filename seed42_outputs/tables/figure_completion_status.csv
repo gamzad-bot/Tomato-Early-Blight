@@ -1,0 +1,13 @@
+Figure,Filename,Status
+Figure 1,fig01_samples.png,File present
+Figure 2,fig02_pipeline.png,File present
+Figure 3,fig03_loss.png,File present
+Figure 4,fig04_accuracy.png,File present
+Figure 5,fig05_misclassified.png,File present
+Figure 6,fig06_correct_healthy.png,File present
+Figure 7,fig07_RF_SVM.png,File present
+Figure 8,fig08_GB.png,File present
+Figure 9,fig09_tsne.png,File present
+Figure 10,fig10_tsne_comparison.png,File present
+Figure 11 - Grad-CAM,fig11_gradcam.png,File present
+Figure 12 - SHAP,fig12_shap.png,File present

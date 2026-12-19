@@ -1,0 +1,9 @@
+Model,Metric,Paper,Replication,Difference_pp
+SVM,Accuracy,100.0,100.0,0.0
+SVM,Precision,100.0,100.0,0.0
+SVM,Recall,100.0,100.0,0.0
+SVM,F1,100.0,100.0,0.0
+GB,Accuracy,100.0,100.0,0.0
+GB,Precision,100.0,100.0,0.0
+GB,Recall,100.0,100.0,0.0
+GB,F1,100.0,100.0,0.0

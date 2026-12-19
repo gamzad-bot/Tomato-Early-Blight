@@ -1,0 +1,11 @@
+Model,Class,TP,FP,TN,FN
+RF,early_blight,197,0,199,1
+RF,healthy,199,1,197,0
+SVM,early_blight,197,0,199,1
+SVM,healthy,199,1,197,0
+GB,early_blight,196,2,197,2
+GB,healthy,197,2,196,2
+Ensemble,early_blight,197,1,198,1
+Ensemble,healthy,198,1,197,1
+CNN,early_blight,198,0,199,0
+CNN,healthy,199,0,198,0
